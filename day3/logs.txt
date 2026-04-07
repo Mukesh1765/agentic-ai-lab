@@ -1,0 +1,104 @@
+INPUT: what is 12 * 5
+TOOL: calculator
+OUTPUT: Invalid calculation!
+
+INPUT: what is 12 * 5
+TOOL: calculator
+OUTPUT: Result: 60
+
+INPUT: 12 - 2
+TOOL: calculator
+OUTPUT: Result: 10
+
+INPUT: what is 7*8*2 + 10
+TOOL: calculator
+OUTPUT: Result: 122
+
+INPUT: calculate (5 + 3) * 2
+TOOL: calculator
+OUTPUT: Result: 16
+
+INPUT: weather nagpur
+TOOL: weather
+OUTPUT: Weather in nagpur: 27.01°C, haze
+
+INPUT: weather hyderabad
+TOOL: weather
+OUTPUT: Weather in hyderabad: 26.73°C, clear sky
+
+INPUT: weather hyderabad
+TOOL: weather
+OUTPUT: Weather in hyderabad: 27.73°C, clear sky
+
+INPUT: what is weather in chennai
+TOOL: weather
+OUTPUT: Weather in chennai: 29.27°C, few clouds
+
+INPUT: summarize Artificial intelligence is transforming industries worldwide. It improves efficiency and decision making.
+TOOL: summarizer
+OUTPUT: Artificial intelligence is transforming industries worldwide. It improves efficiency and decision making.
+
+INPUT: summarize Renewable energy sources like solar and wind reduce pollution and help sustainability. Governments are investing in green technologies.
+TOOL: summarizer
+OUTPUT: Renewable energy sources like solar and wind reduce pollution and help sustainability. Governments are investing in green technologies.
+
+INPUT: summarize Machine learning enables computers to learn from data. It is widely used in recommendation systems, fraud detection, and automation.
+TOOL: summarizer
+OUTPUT: Machine learning enables computers to learn from data. It is widely used in recommendation systems, fraud detection, and automation.
+
+INPUT: can you calculate 25 * 4
+TOOL: calculator
+OUTPUT: Result: 100
+
+INPUT: tell me weather in bangalore
+TOOL: weather
+OUTPUT: Weather in bangalore: 24.66°C, clear sky
+
+INPUT: please summarize Artificial intelligence helps automation in industries
+TOOL: summarizer
+OUTPUT: please  Artificial intelligence helps automation in industries.
+
+INPUT: hello
+TOOL: calculator
+OUTPUT: Invalid calculation!
+
+INPUT: what are you doing
+TOOL: summarizer
+OUTPUT: what are you doing.
+
+INPUT: weather mars
+TOOL: weather
+OUTPUT: Weather in mars: 3.37°C, clear sky
+
+INPUT: summarize hi
+TOOL: summarizer
+OUTPUT: hi.
+
+INPUT: calculate abc + 10
+TOOL: calculator
+OUTPUT: Result: 10
+
+INPUT: what is 12 * 5
+TOOL: calculator
+OUTPUT: Result: 60
+
+INPUT: what is 12 * 5
+TOOL: calculator
+OUTPUT: Result: 60
+
+INPUT: weather nagpur
+TOOL: weather
+OUTPUT: Weather in nagpur: 27.01°C, haze
+
+INPUT: summarize Artificial intelligence is transforming industries worldwide. It improves efficiency.
+TOOL: summarizer
+OUTPUT: Artificial intelligence is transforming industries worldwide. It improves efficiency.
+
+INPUT: hello
+TOOL: none
+OUTPUT: Sorry, I can only help with calculations, weather, or summarization.
+
+INPUT: what is abc + 10
+TOOL: calculator
+OUTPUT: Result: 10
+
